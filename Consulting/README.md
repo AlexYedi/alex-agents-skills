@@ -73,7 +73,7 @@ A. Understand          B. Analyze & target        C. Plan & justify      D. Spec
 
 ## Using them
 
-Invoke any step directly, e.g. `alex:consulting-boundary-setting`, or walk the whole engagement
+Invoke any step directly, e.g. `alex-consulting:consulting-boundary-setting`, or walk the whole engagement
 A → D. Each skill also cross-links to relevant standing library skills (e.g.
 `consulting-constraint-analysis` ↔ `systems-thinking`, `consulting-agent-contract` ↔
 `agent-memory-and-guardrails`, `consulting-acceptance-bar` ↔ `observability-designer`).

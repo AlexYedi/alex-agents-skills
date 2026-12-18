@@ -16,8 +16,8 @@ multi-perspective coverage at this stage.
 | Modern software engineering practices | `alex:cto-architect` | `engineering:tech-debt` |
 | LLMs / agents / prompting | `ai-product-strategy` | `alex:cto-architect` |
 | Product management | `head-of-product-engineering` | `defining-product-vision` |
-| Sales methodology | `alex:winning-by-design-sales-excellence-framework` | `alex:the-meddpicc-enterprise-deal-desk` |
-| Enterprise sales | `alex:the-meddpicc-enterprise-deal-desk` | — |
+| Sales methodology | `alex-gtm:winning-by-design-sales-excellence-framework` | `alex-gtm:the-meddpicc-enterprise-deal-desk` |
+| Enterprise sales | `alex-gtm:the-meddpicc-enterprise-deal-desk` | — |
 | Marketing / GTM strategy | `marketing:campaign-plan` (closest available) | — |
 | Research methods | `conducting-user-interviews` | — |
 | Org leadership / management | `head-of-product-engineering` | `systems-thinking` |

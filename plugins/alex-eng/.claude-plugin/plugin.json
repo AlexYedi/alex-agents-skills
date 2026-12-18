@@ -1,0 +1,10 @@
+{
+  "name": "alex-eng",
+  "version": "0.9.0",
+  "description": "Hands-on software engineering: frontend and full-stack builds, design systems, git, TDD, tech debt, observability, platform infrastructure. Invoke skills as alex-eng:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

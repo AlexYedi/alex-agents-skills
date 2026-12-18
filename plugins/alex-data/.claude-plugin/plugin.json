@@ -1,0 +1,10 @@
+{
+  "name": "alex-data",
+  "version": "0.9.0",
+  "description": "Data engineering and decision analytics: data architecture, contracts, quality, governance, statistics, experiments, dashboards. Invoke skills as alex-data:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

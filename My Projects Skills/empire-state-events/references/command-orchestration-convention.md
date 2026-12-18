@@ -45,7 +45,7 @@ lands. If a command only lists agents under an "Invocations" heading, it is a sp
 
 ## Conventions
 - **Frontmatter:** `description` (required) + `argument-hint`. Reference plugin skills with the `alex:`
-  prefix when they live in the `alex` plugin (e.g. `alex:message-architecture`, not `message-architecture`).
+  prefix when they live in the `alex` plugin (e.g. `alex-gtm:message-architecture`, not `message-architecture`).
 - **Placement:** `.claude/commands/<kebab-name>.md`. Methodology lives elsewhere; the command is the shape.
 - **Scaffold ≠ shipped.** A command with orchestration deferred is a **draft**: it lives in Linear (Backlog, label `parked`,
   body `Revisit trigger: …`), never in `commands/`, until steps 1–7 are real.

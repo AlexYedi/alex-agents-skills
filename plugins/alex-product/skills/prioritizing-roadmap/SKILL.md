@@ -65,7 +65,7 @@ For all 91 insights from 75 guests, see `references/guest-insights.md`
 
 ## Leverage-point distribution check
 
-Before finalizing a roadmap, score each candidate on which leverage point it acts on (catalog at `../systems-thinking/references/leverage-points.md`):
+Before finalizing a roadmap, score each candidate on which leverage point it acts on (catalog at `references/leverage-points.md` in the `alex:systems-thinking` skill):
 
 - **#12 Numbers / #11 Buffers / #10 Stocks-and-Flows / #9 Delays** — physical-layer interventions. Necessary but rarely strategic.
 - **#8 Balancing loops / #7 Reinforcing loops / #6 Information flows** — system-control layer. Often high-leverage, often missed.
@@ -80,6 +80,6 @@ When two items have similar ICE/RICE scores, prefer the one acting on the higher
 - Writing PRDs
 - Defining Product Vision
 - Writing North Star Metrics
-- Systems Thinking — see leverage-point distribution check above; also `../systems-thinking/references/applications-to-product-and-engineering.md` for product-roadmap examples
+- Systems Thinking — see leverage-point distribution check above; also `references/applications-to-product-and-engineering.md` in the `alex:systems-thinking` skill for product-roadmap examples
 - `head-of-product-engineering` — invokes this skill in Workflow 4 with the Three-Horizon and leverage-point lenses applied
 - `product-management:roadmap-update` — operational roadmap update workflow

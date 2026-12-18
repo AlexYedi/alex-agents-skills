@@ -19,10 +19,10 @@ by the event-research skill). The skill reads from the brief — it does not do 
 - `.claude/references/outreach-templates.md` — **200-char connection request note patterns** (Patterns 1-3), anti-patterns, personalization rubric, character-count discipline
 
 **Craft references (load when entering the relevant step; the `alex:*` ones are plugin skills, invoked via the Skill tool):**
-- `alex:brand-storytelling` — narrative arcs, "5-second moment," movement framing → used in Step 2 + Step 3
-- `alex:message-architecture` — Promise → Proof → Hook → CTA, hook formulas → used in Step 3
+- `alex-gtm:brand-storytelling` — narrative arcs, "5-second moment," movement framing → used in Step 2 + Step 3
+- `alex-gtm:message-architecture` — Promise → Proof → Hook → CTA, hook formulas → used in Step 3
 - `.claude/skills/content-patterns/visual-briefs.md` — carousel-as-narrative pattern, four arcs, per-slide schema, quality gates → used in Step 3b
-- `alex:cold-email-personalization` (+ its `assets/`) — custom-signal openers, scoring rubric, QA checklist → used in Step 4
+- `alex-gtm:cold-email-personalization` (+ its `assets/`) — custom-signal openers, scoring rubric, QA checklist → used in Step 4
 
 The imported skills *augment* but do **not override** the existing reference files. When guidance conflicts (e.g., voice rules), `content-style-guide.md` and `content-anti-patterns.md` win. Imported skills supply structure and rigor; the references supply Alex's voice.
 
@@ -83,7 +83,7 @@ the forks + Alex's calls into the `## Author Steer` (Sharpen) block and honor th
 
 > **The roundup's job is to SET THE TABLE — not to take a side (rule added 2026-05-30, Upcoming Week post review).** This is the single most important thing about this format. The roundup calls out the topics, gives a brief state-of-the-union, and surfaces the genuine tensions in the field — **without taking a position on them.** Per the stance-license rule in `content-style-guide.md`: a viewpoint needs room for context + analysis to be worth anything, and a synopsis has none. **A hot take in a synopsis = zero value** (social-media slop / unearned posturing). Bold POV is deferred to the per-event and post-event posts, where there's space to earn it. Do NOT editorialize, do NOT declare winners, do NOT append a clever interrogation ("the number worth interrogating: X") to a synopsis — see `content-anti-patterns.md` (editorial kicker, taking-sides, self-as-protagonist).
 
-**Before drafting, load `alex:brand-storytelling`** — but apply it for *framing the week's through-line*, NOT for manufacturing a thesis you then argue. The "movement/five-second-moment" lenses set the frame; they do not license a side.
+**Before drafting, load `alex-gtm:brand-storytelling`** — but apply it for *framing the week's through-line*, NOT for manufacturing a thesis you then argue. The "movement/five-second-moment" lenses set the frame; they do not license a side.
 
 ### Structure
 
@@ -149,8 +149,8 @@ CTA:
 > **Editorial steer overrides these defaults.** Step 1.9 (`steering-interview` Touch 2) and Alex's direction for the specific event/week lead — this format is collaboratively steered by design.
 
 **Before drafting, load both:**
-- `alex:brand-storytelling` — for the post's narrative arc. Apply **"Start in the middle of the action"** (Merci Grace) — open inside the tension, not with setup. Apply **"Problems beat successes"** (Jason Feifer) — the post's insight should orbit a real problem in the topic, not a celebration of progress.
-- `alex:message-architecture` — for hook bank structure. Use the framework's **hook formulas** (question / contrarian / stat / story) to generate variants below. The Hook-Context-Insight-CTA architecture below maps to message-architecture's Audience → Promise → Proof → CTA.
+- `alex-gtm:brand-storytelling` — for the post's narrative arc. Apply **"Start in the middle of the action"** (Merci Grace) — open inside the tension, not with setup. Apply **"Problems beat successes"** (Jason Feifer) — the post's insight should orbit a real problem in the topic, not a celebration of progress.
+- `alex-gtm:message-architecture` — for hook bank structure. Use the framework's **hook formulas** (question / contrarian / stat / story) to generate variants below. The Hook-Context-Insight-CTA architecture below maps to message-architecture's Audience → Promise → Proof → CTA.
 
 ### Structure
 
@@ -314,7 +314,7 @@ The goal of this note is **connection request acceptance**, not engagement after
 
 **For each person** identified in the research brief (speakers, hosts, organizers):
 
-**Before drafting, load `alex:cold-email-personalization` and read these of its assets:**
+**Before drafting, load `alex-gtm:cold-email-personalization` and read these of its assets:**
 - `assets/research-playbook.md` — what counts as a Tier 1 vs Tier 2 signal (recent talks, posts, hires, launches)
 - `assets/scoring-rubric.md` — 0-100 scoring; **gate at ≥80 before presenting to Alex**
 - `assets/qa-checklist.md` — pre-send checklist

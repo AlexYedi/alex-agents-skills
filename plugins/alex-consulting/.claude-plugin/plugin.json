@@ -1,0 +1,10 @@
+{
+  "name": "alex-consulting",
+  "version": "0.9.0",
+  "description": "Automation consulting method: process baselines, AI suitability, task decomposition, agent contracts, acceptance bars, benefits cases, roadmaps. Invoke skills as alex-consulting:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

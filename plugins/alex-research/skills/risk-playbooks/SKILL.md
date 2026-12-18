@@ -98,7 +98,7 @@ Note: unlike other product specialists in this library, risk-playbooks is synthe
 
 ## System-traps-as-risk-taxonomy
 
-The 8 system archetypes from Meadows (catalog at `../systems-thinking/references/system-archetypes.md`) are a parallel risk taxonomy to the SRE/launch categories above. Use them to surface risks the standard categories miss. Each archetype names a chronic structural failure mode with a known shape:
+The 8 system archetypes from Meadows (catalog at `references/system-archetypes.md` in the `alex:systems-thinking` skill) are a parallel risk taxonomy to the SRE/launch categories above. Use them to surface risks the standard categories miss. Each archetype names a chronic structural failure mode with a known shape:
 
 | Archetype | What goes wrong post-launch |
 |---|---|
@@ -113,7 +113,7 @@ The 8 system archetypes from Meadows (catalog at `../systems-thinking/references
 
 Add a row to the risk register for any plausible archetype hit. Especially worth screening for at Tier 2+ launches with persistent (not point-in-time) post-launch dynamics.
 
-For deeper diagnostic on second-order effects pre-launch, run the eight-phase analysis in `../systems-thinking/references/diagnostic-questions.md` (phase 7 specifically targets second-order failure modes).
+For deeper diagnostic on second-order effects pre-launch, run the eight-phase analysis in `references/diagnostic-questions.md` in the `alex:systems-thinking` skill (phase 7 specifically targets second-order failure modes).
 
 ## Related Skills
 

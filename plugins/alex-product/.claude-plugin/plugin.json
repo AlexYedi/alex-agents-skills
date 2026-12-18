@@ -1,0 +1,10 @@
+{
+  "name": "alex-product",
+  "version": "0.9.0",
+  "description": "Product management: vision, strategy, discovery and JTBD, PRDs, roadmaps, metrics and OKRs, growth, onboarding, org design. Invoke skills as alex-product:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}
