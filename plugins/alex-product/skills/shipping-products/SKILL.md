@@ -71,7 +71,7 @@ For all 55 insights from 47 guests, see `references/guest-insights.md`
 
 ## Systems-thinking lens for shipping
 
-Two Meadows guidelines apply directly to shipping practice (full coverage in `../systems-thinking/references/dancing-with-systems.md`):
+Two Meadows guidelines apply directly to shipping practice (full coverage in `references/dancing-with-systems.md` in the `alex:systems-thinking` skill):
 
 **Honor, respect, and distribute information (leverage point #6).** Most shipping problems are information problems. Decision makers can't respond to information they don't have, or that's late, or that's biased. Practical implications:
 - Build dashboards engineers can see at-a-glance, not just leadership.
@@ -88,6 +88,6 @@ The "drift to low performance" archetype is the silent killer of shipping cadenc
 - Launch Tiering
 - Risk Playbooks
 - Prioritizing Roadmap
-- Systems Thinking — info flows + feedback policies above; deeper coverage in `../systems-thinking/references/dancing-with-systems.md` and `applications-to-product-and-engineering.md`
+- Systems Thinking — info flows + feedback policies above; deeper coverage in `references/dancing-with-systems.md` in the `alex:systems-thinking` skill and `applications-to-product-and-engineering.md`
 - `engineering:deploy-checklist` — pre-deployment verification
 - `engineering:incident-response` — postmortem feeds back into next launch's playbook

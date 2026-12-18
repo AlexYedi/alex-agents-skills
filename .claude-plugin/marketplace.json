@@ -7,8 +7,8 @@
     {
       "name": "alex",
       "source": "./",
-      "description": "Alex's cross-project skill library \u2014 product, engineering, GTM, data, and operating discipline.",
-      "version": "0.8.0",
+      "description": "Alex's core skills and agents: architecture and build partner, code discipline, pre-mortems, systems thinking, trade-offs, decisions and reviews. Domain skills live in the alex-* plugins.",
+      "version": "0.9.0",
       "author": {
         "name": "Alex Yedibalian"
       },
@@ -20,6 +20,86 @@
         "operating-discipline",
         "skills"
       ]
+    },
+    {
+      "name": "alex-ai",
+      "source": "./plugins/alex-ai",
+      "description": "LLM and agent engineering: prompting, RAG, evals, agent memory, multi-agent orchestration, MCP servers, knowledge graphs.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-eng",
+      "source": "./plugins/alex-eng",
+      "description": "Hands-on software engineering: frontend and full-stack builds, design systems, git, TDD, tech debt, observability, platform infrastructure.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-arch",
+      "source": "./plugins/alex-arch",
+      "description": "Software and distributed-systems architecture: architecture styles and characteristics, service decomposition, APIs, messaging, consistency, scaling, streaming.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-data",
+      "source": "./plugins/alex-data",
+      "description": "Data engineering and decision analytics: data architecture, contracts, quality, governance, statistics, experiments, dashboards.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-product",
+      "source": "./plugins/alex-product",
+      "description": "Product management: vision, strategy, discovery and JTBD, PRDs, roadmaps, metrics and OKRs, growth, onboarding, org design.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-gtm",
+      "source": "./plugins/alex-gtm",
+      "description": "Go-to-market: ICP and targeting, positioning and messaging, outbound and sequences, sales methodology, marketing, pricing, partnerships.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-consulting",
+      "source": "./plugins/alex-consulting",
+      "description": "Automation consulting method: process baselines, AI suitability, task decomposition, agent contracts, acceptance bars, benefits cases, roadmaps.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
+    },
+    {
+      "name": "alex-research",
+      "source": "./plugins/alex-research",
+      "description": "Research and financial analysis: research briefs, market signals and scenarios, financial statements and models, risk playbooks.",
+      "version": "0.9.0",
+      "author": {
+        "name": "Alex Yedibalian"
+      },
+      "license": "MIT"
     }
   ]
 }

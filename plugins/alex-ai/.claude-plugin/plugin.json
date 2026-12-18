@@ -1,0 +1,10 @@
+{
+  "name": "alex-ai",
+  "version": "0.9.0",
+  "description": "LLM and agent engineering: prompting, RAG, evals, agent memory, multi-agent orchestration, MCP servers, knowledge graphs. Invoke skills as alex-ai:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

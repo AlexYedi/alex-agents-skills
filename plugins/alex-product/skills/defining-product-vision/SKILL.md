@@ -65,7 +65,7 @@ For all 143 insights from 101 guests, see `references/guest-insights.md`
 
 ## Vision as a paradigm-level intervention
 
-In Meadows' leverage-point hierarchy (`../systems-thinking/references/leverage-points.md`), product vision operates at **leverage point #2 — Paradigms**, the second-highest place to intervene in any system. A vision isn't a roadmap; it's an attempt to shift the underlying mental model in which roadmap decisions get made.
+In Meadows' leverage-point hierarchy (`references/leverage-points.md` in the `alex:systems-thinking` skill), product vision operates at **leverage point #2 — Paradigms**, the second-highest place to intervene in any system. A vision isn't a roadmap; it's an attempt to shift the underlying mental model in which roadmap decisions get made.
 
 This is also why most vision work fails: societies (and orgs) resist paradigm shifts harder than any other change. The discipline (per Kuhn, whom Meadows cites):
 
@@ -82,7 +82,7 @@ The related leverage point at #3 (Goals) is the operational layer below — what
 
 - Writing North Star Metrics
 - Prioritizing Roadmap
-- Systems Thinking — see vision-as-paradigm-intervention above; deeper coverage in `../systems-thinking/references/applications-to-product-and-engineering.md`
+- Systems Thinking — see vision-as-paradigm-intervention above; deeper coverage in `references/applications-to-product-and-engineering.md` in the `alex:systems-thinking` skill
 - AI Product Strategy
 - `brand-storytelling` — the narrative wrapper around the paradigm shift
 - `head-of-product-engineering` — invokes this skill in Workflow 2 (Vision & Strategy)

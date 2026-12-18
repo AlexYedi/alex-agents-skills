@@ -78,7 +78,7 @@ For all 179 insights from 94 guests, see `references/guest-insights.md`
 
 ## Systems-thinking lens for AI products
 
-Three Meadows concepts apply directly to AI product design (full coverage in `../systems-thinking/references/applications-to-product-and-engineering.md`):
+Three Meadows concepts apply directly to AI product design (full coverage in `references/applications-to-product-and-engineering.md` in the `alex:systems-thinking` skill):
 
 **1. Bounded rationality (LLM context windows).** The model makes "rational" decisions inside its bounded view (context + training distribution). Most "AI hallucination" is actually a leverage-point #6 problem (information flows): the model can only respond to what it sees. Designing for AI products is largely designing what reaches the model and what reaches users about the model's outputs.
 
@@ -91,7 +91,7 @@ The "build for the slope, not the snapshot" principle = leverage point #4 (self-
 ## Related Skills
 
 - Writing PRDs
-- Systems Thinking — bounded rationality + feedback loops above; deeper coverage in `../systems-thinking/references/applications-to-product-and-engineering.md`
+- Systems Thinking — bounded rationality + feedback loops above; deeper coverage in `references/applications-to-product-and-engineering.md` in the `alex:systems-thinking` skill
 - Writing North Star Metrics
 - Shipping Products
 - `claude-api` — implementation patterns (caching, thinking, tool use)

@@ -1,7 +1,7 @@
 # Canonical PRD template (build-elevating)
 
 **Purpose.** The default spec for any non-trivial build (PR template box 1, `.github/pull_request_template.md`). Composed from Alex's own
-corpus (`alex:writing-prds`, `alex:writing-north-star-metrics`, `alex:ai-product-strategy`, `alex:risk-playbooks`,
+corpus (`alex-product:writing-prds`, `alex-product:writing-north-star-metrics`, `alex-product:ai-product-strategy`, `alex-research:risk-playbooks`,
 `alex:head-of-product-engineering`, `alex:systems-thinking`) + external canon (Amazon PR-FAQ, Shape Up, the
 Linear Method, spec-kit, Anthropic's agent-engineering posts).
 
@@ -58,7 +58,7 @@ why?"* — top 2-3 failure modes + the fix folded into the plan.
 - **Acceptance criteria** — each requirement as a *checkable statement the build-quality judge can grade*.
   "Done" = these pass. This is the PRD→Linear→judge loop-closer.
 
-**7. AI-native fields** *(for AI/agent builds — from `alex:ai-product-strategy`).*
+**7. AI-native fields** *(for AI/agent builds — from `alex-product:ai-product-strategy`).*
 Human-AI boundary (what the agent decides vs. the human gates); failure/squishiness UX (the 1% wrong);
 built-for-the-slope (swappable models); which eval/judge *is* the living acceptance layer.
 
@@ -83,11 +83,11 @@ pattern — make the invariants machine-consumable, not prose the agent may skip
 
 | Section | Satisfies |
 |---|---|
-| 1 Problem/why-now | `alex:writing-prds` "problem first"; PR-FAQ |
+| 1 Problem/why-now | `alex-product:writing-prds` "problem first"; PR-FAQ |
 | 3 Alternatives | decision rationale (the R2 lesson); Shape-Up pitch |
 | 4 Leverage/systems | systems-thinking harness; guards the diagnosed root cause |
 | 5 Pre-mortem | **PR template box 3** (adversarial pass) — inline, not separate |
-| 6 Success + eval + metric→action | `alex:writing-north-star-metrics`; null-baseline rule (no orphan metrics); "evals as PRDs" |
+| 6 Success + eval + metric→action | `alex-product:writing-north-star-metrics`; null-baseline rule (no orphan metrics); "evals as PRDs" |
 | 6 Acceptance criteria | **build-quality judge** grades against the spec, not vibes |
 | 8 Deferred details | anti-staleness (the chunk-size-was-wrong-by-Phase-0 lesson) |
 | 10 Linear + decision log | **PR template box 2**; anti-staleness engine |

@@ -68,7 +68,7 @@ before architecting — wrong assumptions are expensive
 
 ## Tools boundary
 
-Trust tier T6: reads the private repo, so no web tools and no MCP writes. Ask the parent for a research-analyst pass when vendor docs are needed. Load the architecture skills that fit the question (e.g. alex:architecture-characteristics-and-tradeoffs, alex:ai-agent-design-patterns, alex:multi-agent-orchestration, alex:consulting-failure-design) instead of reasoning from general knowledge. Model is chosen per dispatch (`model:` on the Agent call); no pin here.
+Trust tier T6: reads the private repo, so no web tools and no MCP writes. Ask the parent for a research-analyst pass when vendor docs are needed. Load the architecture skills that fit the question (e.g. alex-arch:architecture-characteristics-and-tradeoffs, alex-ai:ai-agent-design-patterns, alex-ai:multi-agent-orchestration, alex:consulting-failure-design) instead of reasoning from general knowledge. Model is chosen per dispatch (`model:` on the Agent call); no pin here.
 
 
 ## Handback (teaching contract — every response ends with this)

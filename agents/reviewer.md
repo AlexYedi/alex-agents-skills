@@ -30,7 +30,7 @@ Review a diff (staged, last commit, or a branch against its base) using `alex:ka
 
 ## Mode: `safeguards`
 
-Review an agent, workflow or demo for how it stays safe, using `alex:consulting-failure-design`, `alex:agent-memory-and-guardrails` and `alex:ai-agent-design-patterns`. Classify every safeguard into one of three layers and test each layer alone (a flaw in one layer is a defect even if another layer would catch it):
+Review an agent, workflow or demo for how it stays safe, using `alex:consulting-failure-design`, `alex-ai:agent-memory-and-guardrails` and `alex-ai:ai-agent-design-patterns`. Classify every safeguard into one of three layers and test each layer alone (a flaw in one layer is a defect even if another layer would catch it):
 1. **Containment:** where does the agent's code run (e.g. a sandbox)? What can it reach (filesystem, network, credentials)? Could it escape or exfiltrate?
 2. **Policy:** what rules limit its actions, and are they enforced outside the model (tool allowlists, deny lists, policy engines) or only requested in a prompt?
 3. **Evidence:** what record proves it behaved (traces, evals, logs)? Would a judge see the safeguard working in the demo, or only be told about it?

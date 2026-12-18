@@ -55,7 +55,11 @@ for h in "${HOOKS[@]}"; do
 
 command -v claude >/dev/null 2>&1 || exit 0
 
-PLUGIN="alex@alex-agents-skills"
+# Core plugin is on everywhere. Domain plugins are installed but off at user
+# scope; a project turns one on with `claude plugin enable <name> --scope project`.
+CORE="alex"
+DOMAINS="alex-ai alex-eng alex-arch alex-data alex-product alex-gtm alex-consulting alex-research"
+MK="alex-agents-skills"
 HOOK_NAME="$(basename "$0")"
 HEAD_SHA="$(git rev-parse HEAD 2>/dev/null)"
 LOG_FILE="${TMPDIR:-/tmp}/alex-agents-skills-plugin-update.log"
@@ -96,13 +100,20 @@ RELEASE="$HOME/Documents/GitHub/alex-agents-skills-release"
     fi
 
     echo "installed ${installed:0:7} != HEAD — reinstalling"
-    claude plugin uninstall "$PLUGIN" --scope user --keep-data 2>&1
-    if claude plugin install "$PLUGIN" --scope user 2>&1 \
-       || { echo "install failed — retrying once"; sleep 3; claude plugin install "$PLUGIN" --scope user 2>&1; }; then
+    failed=""
+    for name in $CORE $DOMAINS; do
+      P="$name@$MK"
+      claude plugin uninstall "$P" --scope user --keep-data >/dev/null 2>&1
+      claude plugin install "$P" --scope user 2>&1 \
+        || { echo "install $P failed — retrying once"; sleep 3; claude plugin install "$P" --scope user 2>&1; } \
+        || failed="$failed $P"
+    done
+    for name in $DOMAINS; do claude plugin disable "$name@$MK" --scope user >/dev/null 2>&1; done
+    if [ -z "$failed" ]; then
       echo "$HEAD_SHA" > "$STAMP"
     else
       rm -f "$STAMP"
-      echo "!! INSTALL FAILED — plugin is NOT installed. Run: claude plugin install $PLUGIN --scope user"
+      echo "!! INSTALL FAILED for:$failed — run: claude plugin install <name>@$MK --scope user"
       exit 1
     fi
     echo "done — restart Claude Code sessions to pick it up"

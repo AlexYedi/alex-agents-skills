@@ -1,0 +1,10 @@
+{
+  "name": "alex-gtm",
+  "version": "0.9.0",
+  "description": "Go-to-market: ICP and targeting, positioning and messaging, outbound and sequences, sales methodology, marketing, pricing, partnerships. Invoke skills as alex-gtm:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

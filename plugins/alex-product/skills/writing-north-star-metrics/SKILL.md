@@ -71,7 +71,7 @@ For all 35 insights from 27 guests, see `references/guest-insights.md`
 
 ## Goodhart-resistant metric design (systems-thinking lens)
 
-Two Meadows archetypes apply directly to metric selection (`../systems-thinking/references/system-archetypes.md`):
+Two Meadows archetypes apply directly to metric selection (`references/system-archetypes.md` in the `alex:systems-thinking` skill):
 
 **Seeking the Wrong Goal:** the system is exquisitely sensitive to the goal of its feedback loops. If the goal is defined inaccurately, the system will obediently produce the wrong outcome. The system isn't broken — it's optimizing perfectly toward the wrong target.
 
@@ -93,5 +93,5 @@ This is leverage point #6 (information flows) crossed with leverage point #3 (go
 - Prioritizing Roadmap
 - AI Product Strategy
 - Writing PRDs
-- Systems Thinking — Goodhart resistance above; deeper coverage in `../systems-thinking/references/system-archetypes.md` and `applications-to-product-and-engineering.md`
+- Systems Thinking — Goodhart resistance above; deeper coverage in `references/system-archetypes.md` in the `alex:systems-thinking` skill and `applications-to-product-and-engineering.md`
 - `product-management:metrics-review` — operational cadence for catching drift

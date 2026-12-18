@@ -1,0 +1,10 @@
+{
+  "name": "alex-research",
+  "version": "0.9.0",
+  "description": "Research and financial analysis: research briefs, market signals and scenarios, financial statements and models, risk playbooks. Invoke skills as alex-research:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

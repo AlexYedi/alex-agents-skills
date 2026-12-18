@@ -1,0 +1,10 @@
+{
+  "name": "alex-arch",
+  "version": "0.9.0",
+  "description": "Software and distributed-systems architecture: architecture styles and characteristics, service decomposition, APIs, messaging, consistency, scaling, streaming. Invoke skills as alex-arch:<skill-name>.",
+  "author": {
+    "name": "Alex Yedibalian"
+  },
+  "repository": "https://github.com/AlexYedi/alex-agents-skills",
+  "license": "MIT"
+}

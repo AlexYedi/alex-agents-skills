@@ -9,7 +9,8 @@ alex-agents-skills/
 ├── .claude-plugin/
 │   ├── plugin.json          # Plugin manifest (name, version, author)
 │   └── marketplace.json     # Marketplace manifest (registers the plugin)
-├── skills/                  # Plugin-loaded skills. FLAT, one level deep.
+├── skills/                  # Core `alex` plugin skills. FLAT, one level deep.
+├── plugins/alex-<domain>/   # Domain plugins: .claude-plugin/plugin.json + skills/<name>/
 │   └── <skill-name>/
 │       ├── SKILL.md         # Required. Frontmatter + instructions.
 │       └── references/      # Optional supporting files.
@@ -23,11 +24,11 @@ alex-agents-skills/
 └── output/                  # Generated artifacts (gitignored where relevant)
 ```
 
-Only `skills/<name>/SKILL.md` files are auto-discovered by Claude Code. Anything under domain folders is treated as documentation/source-of-truth for future migration, not a live skill.
+Only `skills/<name>/SKILL.md` (core) and `plugins/<plugin>/skills/<name>/SKILL.md` (domain plugins) are auto-discovered. Anything under domain folders is treated as documentation/source-of-truth for future migration, not a live skill.
 
 ## Adding a new skill
 
-1. Create `skills/<kebab-name>/` (lowercase, hyphen-separated, max 64 chars).
+1. Pick the plugin by domain (core `skills/` only for cross-cutting skills; otherwise `plugins/alex-<domain>/skills/`). Create `<that dir>/<kebab-name>/` (lowercase, hyphen-separated, max 64 chars).
 2. Create `skills/<kebab-name>/SKILL.md` with YAML frontmatter:
    ```yaml
    ---
@@ -66,7 +67,7 @@ To remove: `rm .git/hooks/{post-commit,post-merge,post-rewrite}`. If you don't r
 
 ## Naming conventions
 
-- Skill folder name = invocation name. `skills/cto-architect/` → `alex:cto-architect`.
+- Skill folder name = invocation name, prefixed by its plugin. `skills/cto-architect/` → `alex:cto-architect`; `plugins/alex-gtm/skills/copy-frameworks/` → `alex-gtm:copy-frameworks`.
 - The `alex:` prefix is the plugin namespace; it's added automatically.
 - Avoid collisions across `skills/`. The first migration audit (YED-32) found 3 collisions (`suppression-logic`, `signal-scoring`, `outbound-plays`) under `GTM/Growth/intent-signal-orchestration/` and `GTM/Marketing/intent-signal-orchestration/`. Both umbrellas were byte-identical (Marketing was a copy of Growth from commit `7d16627`), so the Marketing umbrella was deleted and Growth is canonical. For future collisions: if byte-identical, dedupe by deleting the copy; if truly distinct, prefix with the lower-precedence umbrella name (e.g., `marketing-foo`).
 - For project-specific skills, put them in `<project>/.claude/skills/<name>/`. They get a short name (no namespace) and override any same-named plugin skill.

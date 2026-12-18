@@ -39,7 +39,7 @@ skill.
 
 ## Conventions
 - **Frontmatter:** `description` (required) + `argument-hint`. Reference plugin skills by their invocation
-  prefix (e.g. `alex:message-architecture`), not the bare name.
+  prefix (e.g. `alex-gtm:message-architecture`), not the bare name.
 - **Scaffold ≠ shipped.** An orchestrator with dispatch deferred is a **draft** — mark it `DRAFT` / keep it
   out of the runnable set until steps 1–7 are real (or explicitly N/A-with-reason).
 - **Completeness is judged against this skeleton.** A file that lists agents without dispatch/collect/output

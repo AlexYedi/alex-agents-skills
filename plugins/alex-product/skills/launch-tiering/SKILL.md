@@ -84,7 +84,7 @@ The tier-up scale is also a *systems-thinking dose-up scale*. Higher tier = more
 | Tier | Second-order analysis required |
 |---|---|
 | **0** | Quick informal check. "If this fails, what's the blast radius?" Usually contained to one team/feature. |
-| **1** | Run phases 1-4 of the systems-thinking eight-phase analysis (`../systems-thinking/references/diagnostic-questions.md`): bound system, stocks/flows, loops, archetype check. |
+| **1** | Run phases 1-4 of the systems-thinking eight-phase analysis (`references/diagnostic-questions.md` in the `alex:systems-thinking` skill): bound system, stocks/flows, loops, archetype check. |
 | **2+** | Full eight-phase analysis. Explicitly enumerate second-order effects on adjacent teams/products/customers. Screen against all 8 system archetypes (`system-archetypes.md`). |
 
 Pattern: Tier 2+ launches that succeed on the launch metric while breaking a higher-leverage system property (resilience, self-organization, hierarchy — see `system-properties.md`) are the most damaging failures because they don't show up as failures in the launch retro.
