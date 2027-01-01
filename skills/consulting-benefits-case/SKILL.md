@@ -1,21 +1,17 @@
 ---
 name: consulting-benefits-case
 description: >
-  Benefits Realization Management (Ward & Daniel, *Benefits Management: How to Increase the
-  Business Value of Your IT Investments*, Cranfield School of Management/Wiley, 2006) plus
-  Amdahl's Law (1967) as the honesty check on speedup claims. Builds a Benefits Dependency
-  Network linking investment objectives to business benefits to business/enabling changes to
-  technology enablers, assigns each benefit an owner, measure, and baseline, then deflates every
-  per-step automation gain into a realistic end-to-end figure before it goes into an ROI case.
-  Use it once the roadmap is sequenced and before you commit to a business case or an
-  acceptance bar.
+  Benefits Realization Management (Ward & Daniel, *Benefits Management*, 2006) plus Amdahl's Law
+  (1967) as the honesty check on speedup claims. Builds a Benefits Dependency Network linking
+  investment objectives to business benefits to business/enabling changes to technology
+  enablers, assigns each benefit an owner, measure, and baseline, then deflates every per-step
+  automation gain into a realistic end-to-end figure before it goes into an ROI case. Use it
+  once the roadmap is sequenced and before you commit to a business case or an acceptance bar.
   Triggers - "build the benefits case", "benefits dependency network", "BDN", "benefits
   realization management", "who owns this benefit", "Ward and Daniel", "what's the real ROI",
-  "Amdahl's law", "deflate this speedup claim", "how much will automation actually save",
-  "the un-automated fraction", "justify this investment", "benefit measures for go-live",
-  "will this actually move the number". Produces a Benefits Dependency Network sketch, a
-  benefits register (benefit/owner/measure/baseline/target/type), an Amdahl worked calc per
-  automation, and a headline ROI.
+  "Amdahl's law", "deflate this speedup claim", "the un-automated fraction". Produces a Benefits
+  Dependency Network sketch, a benefits register (benefit/owner/measure/baseline/target/type),
+  an Amdahl worked calc per automation, and a headline ROI.
 ---
 
 # Benefits Case (Benefits Realization Management, Ward & Daniel + Amdahl's Law)

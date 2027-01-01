@@ -8,16 +8,14 @@ description: >
   reason about static vs dynamic coupling, to assess modularity drivers
   (maintainability/testability/deployability/scalability/availability/
   fault tolerance), and to apply the quantum test before any
-  decomposition decision. This is foundational vocabulary; load it
-  before downstream Hard Parts skills if the team is new to the
-  taxonomy. Triggers - "architectural quantum", "is this a real
-  microservice", "distributed monolith test", "shared database problem",
-  "static coupling", "dynamic coupling", "quantum boundary", "high
-  functional cohesion", "modularity drivers", "should we decompose",
-  "why decompose", "Conway's Law shaped my services", "is this one
-  service or many". Produces a quantum inventory + modularity-driver
-  assessment + ADR if decomposition is being considered. Step-by-step
-  workflow.
+  decomposition decision. This is foundational vocabulary; load it before
+  downstream Hard Parts skills if the team is new to the taxonomy.
+  Triggers - "architectural quantum", "is this a real microservice",
+  "distributed monolith test", "static coupling", "dynamic coupling",
+  "quantum boundary", "modularity drivers", "Conway's Law shaped my
+  services", "is this one service or many". Produces a quantum inventory
+  + modularity-driver assessment + ADR if decomposition is being
+  considered. Step-by-step workflow.
 ---
 
 # Architectural Quanta and Modularity Drivers

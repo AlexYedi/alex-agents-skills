@@ -10,16 +10,12 @@ description: >
   Ford/Richards/Sadalage/Dehghani Software Architecture: The Hard Parts
   Ch 6, 9, 10. Use when a service needs data another service owns, when
   multiple services write the same table, when read latency from sync
-  calls is too high, when designing the data layer for a newly
-  decomposed system, or when an enterprise integration is fighting over
-  who owns a table. Triggers - "data ownership", "who owns this table",
-  "single ownership", "joint ownership", "common ownership", "shared
-  database", "table split", "data domain", "delegate pattern",
-  "replicated cache", "column schema replication", "Apache Ignite",
-  "Hazelcast", "inter-service communication for data", "cross-service
-  query", "stale read", "data freshness", "two services write same
-  data", "we have a shared schema". Produces a per-table ownership map +
-  per-read-path access pattern + ADRs. Step-by-step workflow.
+  calls is too high, when designing the data layer for a newly decomposed
+  system, or when an enterprise integration is fighting over who owns a
+  table. Triggers - "data ownership", "who owns this table", "shared
+  database", "replicated cache", "cross-service query", "stale read".
+  Produces a per-table ownership map + per-read-path access pattern +
+  ADRs. Step-by-step workflow.
 ---
 
 # Data Ownership and Distributed Data Access

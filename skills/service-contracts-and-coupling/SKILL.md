@@ -11,14 +11,11 @@ description: >
   /Avro/GraphQL/OpenAPI/JSON, deciding how to evolve an API without
   breaking consumers, choosing whether to enforce contracts in CI, or
   diagnosing why a contract feels too brittle or too loose. Triggers -
-  "strict contract", "loose contract", "tight contract", "Protobuf",
-  "Avro", "GraphQL schema", "OpenAPI", "gRPC", "consumer-driven
-  contract", "Pact", "Spring Cloud Contract", "stamp coupling",
-  "semantic coupling", "contract versioning", "API versioning", "v1 v2
-  endpoint", "contract testing", "mobile contract", "internal vs
-  external API", "field meaning change", "rename a field". Produces a
-  contract design ADR with chosen position on the strict-loose spectrum
-  and explicit stamp/semantic coupling analysis. Step-by-step workflow.
+  "strict contract", "consumer-driven contract", "stamp coupling",
+  "semantic coupling", "contract versioning", "contract testing", "rename a
+  field". Produces a contract design ADR with chosen position on the
+  strict-loose spectrum and explicit stamp/semantic coupling analysis.
+  Step-by-step workflow.
 ---
 
 # Service Contracts and Coupling

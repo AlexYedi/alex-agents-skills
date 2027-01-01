@@ -3,20 +3,17 @@ name: trade-off-analysis-method
 description: >
   Walks through the 3-step trade-off analysis method from Ford/Richards/
   Sadalage/Dehghani's "Software Architecture: The Hard Parts" (Ch 2 + Ch 15).
-  Surface entangled dimensions, analyze how they're coupled, assess
-  impact of change, score candidate solutions against architectural
-  characteristics, and produce a defensible ADR. Use when making any
-  architecture decision someone will second-guess later, when picking
-  between two or more viable options, when the team is stuck between
-  competing concerns, or when an ADR needs a trade-off table to defend
-  it. This is the meta-skill the book teaches; load it before specific
-  pattern-selection skills if the decision has high downstream impact.
-  Triggers - "trade-off analysis", "tradeoff analysis", "build your own
-  trade-off", "architecture decision", "ADR", "Architecture Decision
-  Record", "we're stuck between X and Y", "how do we decide", "defensible
-  architecture decision", "score the options", "trade-off table",
-  "what are the trade-offs", "discipline for architecture decisions",
-  "explicit trade-off". Produces a fully-scored ADR with trade-off table.
+  Surface entangled dimensions, analyze how they're coupled, assess impact of
+  change, score candidate solutions against architectural characteristics,
+  and produce a defensible ADR. Use when making any architecture decision
+  someone will second-guess later, when picking between two or more viable
+  options, when the team is stuck between competing concerns, or when an ADR
+  needs a trade-off table to defend it. This is the meta-skill the book
+  teaches; load it before specific pattern-selection skills if the decision
+  has high downstream impact. Triggers - "trade-off analysis", "tradeoff
+  analysis", "architecture decision", "ADR", "Architecture Decision Record",
+  "we're stuck between X and Y", "how do we decide", "score the options",
+  "trade-off table". Produces a fully-scored ADR with trade-off table.
   Step-by-step workflow.
 ---
 
