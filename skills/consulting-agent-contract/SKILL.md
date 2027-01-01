@@ -1,19 +1,17 @@
 ---
 name: consulting-agent-contract
 description: >
-  Applies Bertrand Meyer's Design by Contract (Eiffel, 1986; Object-Oriented Software
-  Construction, 1988/1997) and C.A.R. Hoare's axiomatic semantics ("An Axiomatic Basis for
-  Computer Programming," CACM, 1969) to make an AI agent's obligations formal. For each
-  automated behaviour, states the precondition (client's obligation), postcondition
-  (supplier's guarantee), and class invariant (property true at every stable state), then
-  expresses the critical paths as Hoare triples {P} action {Q}.
+  Applies Meyer's Design by Contract (Object-Oriented Software Construction) and Hoare's
+  axiomatic semantics ("An Axiomatic Basis for Computer Programming", 1969) to make an AI
+  agent's obligations formal. For each automated behaviour, states the precondition (client's
+  obligation), postcondition (supplier's guarantee), and class invariant (property true at every
+  stable state), then expresses the critical paths as Hoare triples {P} action {Q}.
   Triggers - "what's the agent's contract", "design by contract for this agent", "Hoare triple",
-  "preconditions and postconditions", "what must be true before the agent runs", "what does the
-  agent guarantee", "agent invariants", "guardrails for this automation", "when should the agent
-  reject vs roll back", "formalize the agent's obligations", "what happens if the precondition
-  is violated", "blame assignment when the agent breaks". Produces an agent-contract spec per
-  behaviour: preconditions | postconditions | invariants (guardrails) | violation responses,
-  plus Hoare triples for the critical paths.
+  "preconditions and postconditions", "what must be true before the agent runs", "agent
+  invariants", "guardrails for this automation", "when should the agent reject vs roll back",
+  "formalize the agent's obligations", "blame assignment when the agent breaks". Produces an
+  agent-contract spec per behaviour: preconditions | postconditions | invariants (guardrails) |
+  violation responses, plus Hoare triples for the critical paths.
 ---
 
 # The Agent Contract (Design by Contract, Meyer, 1986; Hoare logic, 1969)

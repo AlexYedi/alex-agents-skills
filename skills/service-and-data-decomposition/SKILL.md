@@ -1,23 +1,21 @@
 ---
 name: service-and-data-decomposition
 description: >
-  Walks through decomposing a monolithic codebase into services using
-  the two top-level approaches from Ford/Richards/Sadalage/Dehghani
-  Software Architecture: The Hard Parts Ch 4-5 - Component-Based
-  Decomposition (when the codebase has identifiable namespaces/packages)
-  and Tactical Forking (when the codebase is too tangled to analyze).
-  Covers the 6 sequenced Component-Based Decomposition patterns
-  (Identify and Size Components, Gather Common Domain Components,
-  Flatten Components, Determine Component Dependencies, Create Component
-  Domains, Create Domain Services) plus the Elephant Migration
-  Anti-Pattern warning. Use when starting a monolith-to-services
-  migration, picking a decomposition approach, sequencing decomposition
-  steps, or recovering from a stuck decomposition. Triggers - "how do
-  we break up the monolith", "monolith to microservices", "Component-Based
-  Decomposition", "Tactical Forking", "Elephant Migration", "strangler
-  fig vs", "where do we start", "decomposition order", "namespace
-  analysis", "extract first service", "Mikado method". Produces a
-  decomposition plan with ADRs per pattern step. Step-by-step workflow.
+  Walks through decomposing a monolithic codebase into services using the
+  two top-level approaches from Ford/Richards/Sadalage/Dehghani Software
+  Architecture: The Hard Parts Ch 4-5 - Component-Based Decomposition
+  (when the codebase has identifiable namespaces/packages) and Tactical
+  Forking (when the codebase is too tangled to analyze). Covers the 6
+  sequenced Component-Based Decomposition patterns (Identify and Size
+  Components, Gather Common Domain Components, Flatten Components,
+  Determine Component Dependencies, Create Component Domains, Create
+  Domain Services) plus the Elephant Migration Anti-Pattern warning. Use
+  when starting a monolith-to-services migration, picking a decomposition
+  approach, sequencing decomposition steps, or recovering from a stuck
+  decomposition. Triggers - "how do we break up the monolith", "monolith
+  to microservices", "Tactical Forking", "Elephant Migration", "Mikado
+  method". Produces a decomposition plan with ADRs per pattern step.
+  Step-by-step workflow.
 ---
 
 # Service and Data Decomposition

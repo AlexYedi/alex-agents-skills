@@ -1,20 +1,18 @@
-# Agent tools lint (SEC-03, follow-up to YED-259). Every agent declares a minimal `tools:` line, and no
-# agent that reads untrusted text (Web*, Gmail, external search/fetch) also holds an MCP write tool
-# (pipeline CLAUDE.md invariants 5-6; same script as the pipeline repo). Stdlib Python, no third-party
-# action; a violation fails the check.
+# Plugin lints. Two stdlib Python checks, no third-party action; a violation fails the check.
+#   1. Agent tools (SEC-03, follow-up to YED-259): every agent declares a minimal `tools:` line, and no
+#      agent that reads untrusted text (Web*, Gmail, external search/fetch) also holds an MCP write tool
+#      (pipeline CLAUDE.md invariants 5-6; same script as the pipeline repo).
+#   2. Skill front matter: every skills/<dir>/SKILL.md has delimited front matter, a `name:` equal to
+#      its directory, and a `description:` of at most 1,024 characters with no email or phone number.
+# No `paths:` filter on purpose: this job is meant to be a required check, and a required check that a
+# path filter skips never reports, which leaves the pull request pending. It runs on every pull
+# request and every push to main. The workflow name and the job id `lint` stay as they are so the
+# check name is stable.
 name: agent-tools-lint
 on:
   pull_request:
-    paths:
-      - 'agents/**'
-      - 'scripts/lint_agent_tools.py'
-      - '.github/workflows/agent-tools-lint.yml'
   push:
     branches: [main]
-    paths:
-      - 'agents/**'
-      - 'scripts/lint_agent_tools.py'
-      - '.github/workflows/agent-tools-lint.yml'
 permissions:
   contents: read
 
@@ -29,3 +27,7 @@ jobs:
         run: python3 scripts/lint_agent_tools.py --selftest
       - name: Lint every agent file
         run: python3 scripts/lint_agent_tools.py agents
+      - name: Skill front matter self-test (the rule can fail)
+        run: python3 scripts/lint_skill_frontmatter.py --selftest
+      - name: Lint every skill's front matter
+        run: python3 scripts/lint_skill_frontmatter.py skills

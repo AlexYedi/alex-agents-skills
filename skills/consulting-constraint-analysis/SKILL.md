@@ -1,20 +1,17 @@
 ---
 name: consulting-constraint-analysis
 description: >
-  Theory of Constraints (Eliyahu Goldratt, *The Goal*, North River Press, 1984). Finds the one
-  system constraint — the bottleneck that caps the whole process's throughput — and applies the
-  Five Focusing Steps (Identify, Exploit, Subordinate, Elevate, repeat) so that automation
-  investment targets the actual bottleneck instead of a non-constraint that only produces a
-  local, cosmetic gain. Use after the process is mined and cost/time-baselined and candidate
-  automations are designed, to prove the roadmap will move systemwide throughput, not just make
-  a busy-looking step faster.
+  Theory of Constraints (Goldratt, *The Goal*, 1984). Finds the one system constraint — the
+  bottleneck that caps the whole process's throughput — and applies the Five Focusing Steps
+  (Identify, Exploit, Subordinate, Elevate, repeat) so that automation investment targets the
+  actual bottleneck instead of a non-constraint that only produces a local, cosmetic gain. Use
+  after the process is mined and cost/time-baselined and candidate automations are designed, to
+  prove the roadmap will move systemwide throughput, not just make a busy-looking step faster.
   Triggers - "where's the bottleneck", "theory of constraints", "TOC", "find the constraint",
-  "are we automating the right step", "will this actually speed up the process", "Goldratt",
-  "five focusing steps", "drum buffer rope", "local efficiency trap", "what's slowing this down",
-  "is this a real bottleneck or a symptom", "throughput vs local optimization". Produces a
-  constraint diagnosis one-pager: goal & throughput measure, identified constraint & evidence,
-  exploit actions, subordination rules, elevate options mapped to candidate automations, and a
-  next-constraint watch.
+  "are we automating the right step", "Goldratt", "five focusing steps", "drum buffer rope",
+  "local efficiency trap". Produces a constraint diagnosis one-pager: goal & throughput measure,
+  identified constraint & evidence, exploit actions, subordination rules, elevate options mapped
+  to candidate automations, and a next-constraint watch.
 ---
 
 # Constraint Analysis (Theory of Constraints, Goldratt, 1984)

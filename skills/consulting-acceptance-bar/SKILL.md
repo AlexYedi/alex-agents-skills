@@ -1,19 +1,17 @@
 ---
 name: consulting-acceptance-bar
 description: >
-  Service Levels and Error Budgets, as codified by Beyer, Jones, Petoff & Murphy (eds.),
-  *Site Reliability Engineering: How Google Runs Production Systems* (O'Reilly, 2016), the
-  "Service Level Objectives" chapter. Chooses the SLIs that matter for the automation (accuracy,
-  latency, escalation, cost, safety), sets SLOs as the go-live acceptance bar, derives the error
-  budget (1 - SLO), and defines the burn-rate response and change-freeze policy that governs
-  shipping versus hardening once live. Use it as the final gate before go-live, once the benefits
-  case, behaviour spec, and failure modes are in hand.
-  Triggers - "set the acceptance bar", "SLI SLO SLA", "what's the error budget", "service level
-  objective", "are we ready to go live", "google SRE error budget", "burn rate alert", "when do
-  we freeze releases", "define the go-live threshold", "how good does this have to be to ship",
-  "SLO vs SLA", "acceptance criteria for launch", "run-time reliability target", "how much failure
-  can we tolerate". Produces an SLI/SLO table (SLI, definition, SLO target, error budget,
-  monitor/source, owner), a burn-rate & change-freeze policy, and a go-live acceptance checklist.
+  Service Levels and Error Budgets, as codified by Beyer, Jones, Petoff & Murphy (eds.), *Site
+  Reliability Engineering* (2016), the "Service Level Objectives" chapter. Chooses the SLIs that
+  matter for the automation (accuracy, latency, escalation, cost, safety), sets SLOs as the
+  go-live acceptance bar, derives the error budget (1 - SLO), and defines the burn-rate response
+  and change-freeze policy that governs shipping versus hardening once live. Use it as the final
+  gate before go-live, once the benefits case, behaviour spec, and failure modes are in hand.
+  Triggers - "set the acceptance bar", "SLI SLO SLA", "what's the error budget", "are we ready to
+  go live", "burn rate alert", "when do we freeze releases", "define the go-live threshold", "how
+  good does this have to be to ship", "how much failure can we tolerate". Produces an SLI/SLO
+  table (SLI, definition, SLO target, error budget, monitor/source, owner), a burn-rate &
+  change-freeze policy, and a go-live acceptance checklist.
 ---
 
 # The Acceptance Bar (Service Levels and Error Budgets, Beyer, Jones, Petoff & Murphy, 2016)

@@ -6,16 +6,14 @@ description: >
   (Epic Saga, Phone Tag Saga, Fairy Tale Saga, Time Travel Saga, Fantasy Fiction
   Saga, Horror Story, Parallel Saga, Anthology Saga) plus orchestration vs
   choreography, atomic vs eventual consistency, sync vs async communication,
-  stamp coupling for workflow state, and semantic coupling. Use when designing
-  a distributed transaction, picking a saga pattern, deciding between
+  stamp coupling for workflow state, and semantic coupling. Use when designing a
+  distributed transaction, picking a saga pattern, deciding between
   orchestration and choreography, or analyzing why your "saga" feels too
   coupled. Triggers - "saga pattern", "distributed transaction", "Epic Saga",
-  "Anthology Saga", "Parallel Saga", "choreography vs orchestration",
-  "orchestrator service", "compensating transaction", "saga rollback",
-  "atomic across services", "eventual consistency across services",
-  "should we use a saga?", "which saga", "the saga is too coupled",
-  "stamp coupling workflow", "semantic coupling". Produces a saga decision
-  with ADR and named pattern from the 8-saga taxonomy. Step-by-step workflow.
+  "Anthology Saga", "choreography vs orchestration", "compensating transaction",
+  "eventual consistency across services", "should we use a saga?", "the saga is
+  too coupled", "stamp coupling workflow". Produces a saga decision with ADR and
+  named pattern from the 8-saga taxonomy. Step-by-step workflow.
 ---
 
 # Distributed Workflows and Transactional Sagas

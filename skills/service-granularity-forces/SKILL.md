@@ -7,16 +7,14 @@ description: >
   volatility, scalability differential, fault tolerance, security,
   extensibility) push toward smaller services, granularity integrators
   (database transactions, data dependency, workflow coupling, shared
-  code) push toward larger. The architect's job is to name the forces
-  in this situation, weigh them against system characteristics, and
-  derive granularity instead of choosing it up front. Use when sizing a
+  code) push toward larger. The architect's job is to name the forces in
+  this situation, weigh them against system characteristics, and derive
+  granularity instead of choosing it up front. Use when sizing a
   service, deciding whether to split or merge, debating "is this too
   big" or "is this too small", deciding whether a microservice is
   actually micro enough or too micro. Triggers - "how big should this
-  service be", "service granularity", "too many microservices",
-  "nano-services", "split this service", "merge these services",
-  "extract this functionality", "service size", "right-sizing services",
-  "should this be one service or two". Produces a granularity decision
+  service be", "service granularity", "too many microservices", "split
+  this service", "merge these services". Produces a granularity decision
   with forces table and ADR. Step-by-step workflow.
 ---
 
