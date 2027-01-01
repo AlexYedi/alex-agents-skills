@@ -41,6 +41,8 @@ Only `skills/<name>/SKILL.md` files are auto-discovered by Claude Code. Anything
 3. Keep the body concise. Once invoked, the full SKILL.md sits in context for the rest of the session.
 4. Skill names must be unique across `skills/`. There's no nested subdirectory discovery.
 
+CI checks every skill's front matter with `scripts/lint_skill_frontmatter.py` (the `agent-tools-lint` workflow, on every pull request): `name:` must equal the folder name, and the resolved `description:` must be non-empty, at most 1,024 characters, and free of email addresses and phone numbers. Run `python3 scripts/lint_skill_frontmatter.py skills` before you open a PR.
+
 ## Editing an existing skill
 
 1. Edit `skills/<name>/SKILL.md` directly.
